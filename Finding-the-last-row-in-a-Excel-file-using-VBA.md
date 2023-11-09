@@ -14,6 +14,18 @@ Open Excel workbook and populate column A with some number of records. I simply 
 \
 <img src="https://github.com/tholmberg/VBA_SandBox/assets/3209466/81c904b7-211f-4902-9890-11fad0676bb6" width="600" height="300">
 \
+#### Important: You need to _Create A Table with your data_
+\
+This will be slightly more involved when you move to a wide range of data, but for now, just work with our first column. 
+\
+1. Select the column
+2. Select > _Insert_ from the menu
+3. Select > _Table_ from the options within the "Tables" section. 
+<img src="https://github.com/tholmberg/VBA_SandBox/assets/3209466/b5f1a22c-9370-4c3c-a663-ee6e81891d7c" width="600" height="300">
+\
+
+
+\
 Not all code must be written from scratch. We should give _Attribution_ when we use other people code. So this next step comes from
 \
 https://skillsandautomation.com/how-to/how-to-find-last-row-in-excel-vba-using-tables/
