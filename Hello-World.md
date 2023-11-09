@@ -35,4 +35,10 @@ Let's run the code to see our test in action!
 Select the > _RunSub/UseForm button_
 \
 <img src="https://github.com/tholmberg/VBA_SandBox/assets/3209466/1aff1336-4ffb-438a-9026-455cfa122481" width="600" height="300">
+\
+Note: You may be prompted to >_Run_ the _Macros_, just select your code and click run.
+\
+View your work in action! 
+\
+<img src="https://github.com/tholmberg/VBA_SandBox/assets/3209466/23b7c566-814b-4dc4-8260-55454a67bd4a" width="600" height="300">
 
