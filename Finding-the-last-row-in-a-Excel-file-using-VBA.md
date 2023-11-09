@@ -39,3 +39,10 @@ lrow = tblInv.Range.Rows.Count
 lrow = tblInv.Range.Rows(tblInv.Range.Rows.Count).Row
 \
 End Sub
+\
+Let's begin to customize that test code to our data.
+\
+I'm not using any special names, so the example calls for the wrong _table name_. Let's redirect that connection to a basic sheet called "Sheet1" like most basic Excel files will begin with. When you use this for your actual data, you will name this appropriately to your data. 
+\
+<img src="https://github.com/tholmberg/VBA_SandBox/assets/3209466/4836e59f-fd8f-42a5-b74f-acf2d5e134c9" width="600" height="300">
+\
