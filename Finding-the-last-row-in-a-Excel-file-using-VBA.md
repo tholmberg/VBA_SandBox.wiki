@@ -66,3 +66,7 @@ I'm not using any special names, so the example calls for the wrong _table name_
 \
 <img src="https://github.com/tholmberg/VBA_SandBox/assets/3209466/4836e59f-fd8f-42a5-b74f-acf2d5e134c9" width="600" height="300">
 \
+Let's test it! 
+
+![image](https://github.com/tholmberg/VBA_SandBox/assets/3209466/d37a8058-4ecf-425c-9ec0-a758b68802ba)
+
