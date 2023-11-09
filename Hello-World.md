@@ -1,4 +1,4 @@
-### Let's write a simple VBA example! ###
+### Let's write a simple VBA example!
 \
 Open your VBA editor
 \
@@ -10,7 +10,7 @@ This will open a window that you can write this test code.
 \
 <img src ="https://github.com/tholmberg/VBA_SandBox/assets/3209466/7c62f371-2199-4156-996c-ea9d5132dbc0" width="600" height="300">
 \
-### Start a new procedure called ‘sbHellow’###
+### Start a new procedure called ‘sbHellow'
 \
 Let's start a _Procedure_
 \
