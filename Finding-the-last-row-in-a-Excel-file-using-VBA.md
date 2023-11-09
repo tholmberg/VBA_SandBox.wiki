@@ -5,4 +5,11 @@ The task at hand begins with finding the lowest row on any given Excel file. We'
 If a doc has 1000 rows, the program should output 1000. If there's 56,374 rows, that should be output. 
 \ 
 Simple? Right? Let's find out. 
+\
+### Create a File
+\
+Let's build a test file. It doesn't need to have anything special in it. Remember, this step is just finding the lowest row in a document. 
+\
+Open Excel workbook and populate column A with some number of records. I simply populated column A with 1-20 in the corresponding rows. 
 
+<img src="https://github.com/tholmberg/VBA_SandBox/assets/3209466/81c904b7-211f-4902-9890-11fad0676bb6" width="600" height="300">
