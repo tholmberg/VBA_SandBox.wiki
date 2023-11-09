@@ -28,3 +28,11 @@ MsgBox "Hello World!"
 \
 <img src="https://github.com/tholmberg/VBA_SandBox/assets/3209466/a205c69d-4df0-4344-812b-66cde7014b6d" width="600" height="300">
 \
+### Test your code
+\
+Let's run the code to see our test in action! 
+\
+Select the > _RunSub/UseForm button_
+\
+<img src="https://github.com/tholmberg/VBA_SandBox/assets/3209466/1aff1336-4ffb-438a-9026-455cfa122481" width="600" height="300">
+
