@@ -1,4 +1,4 @@
-###Let's write a simple VBA example!###
+### Let's write a simple VBA example! ###
 \
 Open your VBA editor
 \
