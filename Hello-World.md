@@ -16,6 +16,13 @@ Let's start a _Procedure_
 \
 Enter this text -- Sub sbHello()
 \
+### Start a Sub-Procedure
+\
+MsgBox "Hello World!"
+\
+<img src="https://github.com/tholmberg/VBA_SandBox/assets/3209466/a205c69d-4df0-4344-812b-66cde7014b6d" width="600" height="300">
+\
+
 <img src ="https://github.com/tholmberg/VBA_SandBox/assets/3209466/e32f1919-cdb4-4533-8a12-7c5c51621bed" width="600" height="300">
 \
 Then hit enter
