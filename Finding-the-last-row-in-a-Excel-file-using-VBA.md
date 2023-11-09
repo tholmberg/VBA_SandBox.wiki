@@ -23,8 +23,11 @@ This will be slightly more involved when you move to a wide range of data, but f
 3. Select > _Table_ from the options within the "Tables" section. 
 <img src="https://github.com/tholmberg/VBA_SandBox/assets/3209466/b5f1a22c-9370-4c3c-a663-ee6e81891d7c" width="600" height="300">
 \
+
 ![image](https://github.com/tholmberg/VBA_SandBox/assets/3209466/e635568e-84ca-4e26-aac1-1ccf84a90dd8)
+
 \
+
 ![image](https://github.com/tholmberg/VBA_SandBox/assets/3209466/5c9ae701-77da-49e0-ad66-89f37be7374d)
 
 \
