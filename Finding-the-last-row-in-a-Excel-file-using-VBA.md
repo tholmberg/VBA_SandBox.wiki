@@ -11,5 +11,9 @@ Simple? Right? Let's find out.
 Let's build a test file. It doesn't need to have anything special in it. Remember, this step is just finding the lowest row in a document. 
 \
 Open Excel workbook and populate column A with some number of records. I simply populated column A with 1-20 in the corresponding rows. 
-
+\
 <img src="https://github.com/tholmberg/VBA_SandBox/assets/3209466/81c904b7-211f-4902-9890-11fad0676bb6" width="600" height="300">
+\
+Not all code must be written from scratch. We should give _Attribution_ when we use other people code. So this next step comes from
+\
+https://skillsandautomation.com/how-to/how-to-find-last-row-in-excel-vba-using-tables/
