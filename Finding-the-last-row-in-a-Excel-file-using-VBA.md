@@ -24,12 +24,18 @@ Enter the code into your _Edit Window_
 \
 <img src="https://github.com/tholmberg/VBA_SandBox/assets/3209466/4898ca75-4a0a-486e-9343-326ea4b26aef" width="600" height="300">
 \
-Code without comments--
-\Sub Find_Last_Row()
-\Dim tblInv As ListObject
-\Set tblInv = wsInv.ListObjects("InvoiceTable")
-\Dim lrow As Long
-\lrow = tblInv.Range.Rows.Count
-\lrow = tblInv.Range.Rows(tblInv.Range.Rows.Count).Row
-\End Sub
-
+Code without comments
+\
+Sub Find_Last_Row()
+\
+Dim tblInv As ListObject
+\
+Set tblInv = wsInv.ListObjects("InvoiceTable")
+\
+Dim lrow As Long
+\
+lrow = tblInv.Range.Rows.Count
+\
+lrow = tblInv.Range.Rows(tblInv.Range.Rows.Count).Row
+\
+End Sub
