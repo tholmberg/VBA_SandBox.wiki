@@ -70,3 +70,8 @@ Let's test it!
 
 ![image](https://github.com/tholmberg/VBA_SandBox/assets/3209466/d37a8058-4ecf-425c-9ec0-a758b68802ba)
 
+
+\\
+https://www.wallstreetmojo.com/vba-last-row/#h-how-to-find-last-used-row-in-the-column
+
+
