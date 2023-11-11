@@ -23,4 +23,12 @@ It's very straight forward, but also very flexible. This code will look for the 
 \
 ![image](https://github.com/tholmberg/VBA_SandBox/assets/3209466/abfefd37-92cf-4f33-8897-027e1e0521ef)
 
+### Let's Test our code!
+
+Press the play button in the VBA editor to run the code against our file we started earlier. 
+\
+Below is a sample of data that I used to test.
+
+![image](https://github.com/tholmberg/VBA_SandBox/assets/3209466/ccf6bb33-9be3-41db-870d-cb4254c44aaa)
+
 
