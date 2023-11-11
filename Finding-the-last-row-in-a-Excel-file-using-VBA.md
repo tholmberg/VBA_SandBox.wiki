@@ -14,6 +14,8 @@ Open Excel workbook and populate column A with some number of records. I simply 
 \
 <img src="https://github.com/tholmberg/VBA_SandBox/assets/3209466/81c904b7-211f-4902-9890-11fad0676bb6" width="600" height="300">
 \
+
+### Enter the VBA code
 My favorite example of this code came from this webpage - https://www.excelcampus.com/vba/find-last-row-column-cell/
 \
 It's very straight forward, but also very flexible. This code will look for the first non-blank cell while working across and down the entire range of data in a file. 
