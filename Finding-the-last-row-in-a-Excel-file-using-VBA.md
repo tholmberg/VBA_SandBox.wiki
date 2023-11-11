@@ -5,7 +5,7 @@ _What is the lowest row in any given data set?_
 If a doc has 1000 rows, the program should output 1000. If there's 56,374 rows, that should be output. 
 \ 
 Simple? Right? Let's find out. 
-\
+
 ### Create a File
 \
 Let's build a test file. It doesn't need to have anything special in it. Remember, this step is just finding the lowest row in a document. 
