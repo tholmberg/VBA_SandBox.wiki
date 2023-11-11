@@ -18,3 +18,6 @@ My favorite example of this code came from this webpage - https://www.excelcampu
 \
 It's very straight forward, but also very flexible. This code will look for the first non-blank cell while working across and down the entire range of data in a file. 
 \
+![image](https://github.com/tholmberg/VBA_SandBox/assets/3209466/abfefd37-92cf-4f33-8897-027e1e0521ef)
+
+
